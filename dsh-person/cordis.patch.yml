@@ -1,4 +1,0 @@
-- insert:
-    - id: persona
-      name: 'dsh-plugin-persona'
-      config: {}

@@ -1,7 +1,0 @@
-{
-  "meta": {
-    "title": "人设",
-    "description": "在 DSH 设置页直接编写 AI 人设，并注入到 system prompt 中。保存后下一条消息即生效，无需重启；支持注释剥离、长度上限与路径配置。",
-    "detail": "docs/DETAIL.md"
-  }
-}

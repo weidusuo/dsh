@@ -1,7 +1,0 @@
-{
-  "meta": {
-    "title": "Persona",
-    "description": "Edit your AI persona directly in DSH Settings and inject it into the system prompt. Edits apply on the next message with no restart; supports comment stripping, a length cap, and a configurable file path.",
-    "detail": "docs/DETAIL.md"
-  }
-}
