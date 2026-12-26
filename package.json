@@ -1,0 +1,64 @@
+{
+  "name": "dsh-mindmap-studio",
+  "version": "0.1.0",
+  "description": "墨图：在 DSH 里把文字、PDF、Word 和网页链接整理成可交互的思维导图；支持本地规则与 DSH 当前模型生成，无需另外填写 API Key。",
+  "license": "MIT",
+  "author": "MoTu",
+  "homepage": "https://github.com/weidusuo/dsh#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/weidusuo/dsh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/weidusuo/dsh/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "mindmap",
+    "knowledge-tree"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build:client": "node scripts/build-client.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

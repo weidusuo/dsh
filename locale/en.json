@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MoTu mind maps",
+    "description": "Adds a Mind maps page to the DSH sidebar. Paste text, enter a document path or link, or choose a file to build a knowledge tree: click + to expand levels and click a node to read its detailed description. Generate quickly with local rules or let DSH's current model build levels and detailed content for each node; no separate DeepSeek API key is needed. Long documents are extracted chapter by chapter so each chapter's headings and knowledge points are kept; details are processed rather than copied verbatim. Supports PDF, DOCX, TXT, Markdown, and web links. Scanned PDFs receive a clear notice with alternative paths. Mind maps can be zoomed, collapsed, exported as SVG/PNG/Markdown, and are saved to local history."
+  }
+}
