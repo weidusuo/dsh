@@ -18,13 +18,15 @@
 
 ## 安装
 
-- 在 DSH 的 **插件** 页面点 **添加插件**，使用本仓库的 `dsh-mindmap` 分支。
+- 在 DSH 的 **插件** 页面点 **添加插件**，使用本仓库的 `main` 分支（插件在根目录）。
 - 或者用命令行（把 `<profile>` 换成你的 profile，桌面端通常为 `desktop`）：
 
   ```sh
   dsh plugin --profile <profile> add github:weidusuo/dsh
   ```
 
+- 同一仓库的 `packages/dsh-plugin-persona` 目录是人设插件，安装命令为 `dsh plugin --profile <profile> add github:weidusuo/dsh#path:/packages/dsh-plugin-persona`。
+- 旧的 `dsh-mindmap` 分支仍保留，也可以用 `github:weidusuo/dsh#dsh-mindmap` 安装。
 - 本地开发目录：在 **插件** 页面点 **添加插件** 选择本目录，或使用 `dsh plugin --profile <profile> add link:E:/path/to/dsh-plugin`。
 - PDF 解析使用 `pdfjs-dist`。在项目工作区内会复用上级目录已安装的依赖；如果把插件目录单独移动或打包发布，请在插件目录执行 `npm install` 安装它自己的依赖，否则读取 PDF 时会提示解析组件不可用。
 

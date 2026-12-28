@@ -1,0 +1,49 @@
+{
+  "name": "dsh-plugin-persona",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Adds a user-authored persona to the DSH system prompt, read from a markdown file.",
+  "license": "MIT",
+  "homepage": "https://github.com/weidusuo/dsh/tree/main/packages/dsh-plugin-persona#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/weidusuo/dsh.git",
+    "directory": "packages/dsh-plugin-persona"
+  },
+  "bugs": {
+    "url": "https://github.com/weidusuo/dsh/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
